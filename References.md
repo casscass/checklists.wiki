@@ -8,5 +8,4 @@ Page Title| Date Accessed
 <a href="http://www.joelonsoftware.com/articles/fog0000000036.html"><h5>Painless Functional Specification: Part One</h5></a> http://www.joelonsoftware.com/articles/fog0000000036.html | 14/09/2015
 <a href="http://www.joelonsoftware.com/articles/fog0000000035.html"><h5>Painless Functional Specification: Part Two</h5></a> http://www.joelonsoftware.com/articles/fog0000000035.html | 14/09/2015
 <a href="http://www.joelonsoftware.com/articles/fog0000000043.html"><h5>The Joel Test</h5></a> http://www.joelonsoftware.com/articles/fog0000000043.html | 14/09/2015
-
 <a href="http://thehive.beewits.com/the-ultimate-web-design-checklist-things-to-do-when-launching-a-website/"><h5>The ultimate web design checklist</h5></a> http://thehive.beewits.com/the-ultimate-web-design-checklist-things-to-do-when-launching-a-website/ | 14/09/2015
