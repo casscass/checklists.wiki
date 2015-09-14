@@ -1,6 +1,6 @@
-# SPSL Club Checklist for Checklists
+##  SPSL Club Checklist for Checklists
 
-## Scope Document: Cassandra doing it. to be finished by 21/9/15
+### Scope Document:/### Cassandra doing it. to be finished by 21/9/15
 
 ## Sanity checklist: Katy doing it
 
