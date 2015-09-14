@@ -31,7 +31,7 @@ It’s easier to create the database schema after creating the html mock-ups.
 
 •	Pat completed one 
 
-•	Katie to complete
+•	Katie to complete 
 
 •	Cassy to complete one
 
