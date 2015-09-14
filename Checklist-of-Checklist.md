@@ -2,7 +2,7 @@
 
 Scope Document: Cassandra doing it. to be finished by 21/9/15
 
-Sanity checklist: Katy doing it
+****Sanity checklist:**** Katy doing it
 
 Checklist for Documenting the System Administration system: How are we doing it?
 
