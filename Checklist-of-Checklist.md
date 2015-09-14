@@ -1,16 +1,15 @@
 ##  SPSL Club Checklist for Checklists
 
-Scope Document: Cassandra doing it. to be finished by 21/9/15
+****Scope Document:**** Cassandra doing it. to be finished by 21/9/15
 
 ****Sanity checklist:**** Katy doing it
+****Checklist for Documenting the System Administration system:**** How are we doing it?
 
-Checklist for Documenting the System Administration system: How are we doing it?
-
-How are we documenting updates etc? 
+****How are we documenting updates etc?****
 One note is free GET IT Features - Files documentation
 Ever Note – syncs mobile with ipad / computer. Syncs photo doc 
 
-Database schema: p110 ch7
+****Database schema:**** p110 ch7
 It’s easier to create the database schema after creating the html mock-ups.
 
 •	Starts with a conceptual doc, to work out schema.
@@ -21,7 +20,7 @@ It’s easier to create the database schema after creating the html mock-ups.
 
 •	Taxonomy
 
-Wireframe examples of website x 3.
+****Wireframe examples of website x 3.****
 
 •	Pat completed one 
 
@@ -29,37 +28,38 @@ Wireframe examples of website x 3.
 
 •	Cassy to complete one
 
-Web development checklist
+****Web development checklist****
 •	Accessibility
 •	Usability
 •	Features
 •	Modules
 •	Themes
 •	Possible themes
-•	
+	
 
-Pre-launch checklistBudget checklist
+****Pre-launch checklist****
 
-			
-			
-			
-			
-			
-
+****Budget checklist****
 
 			
 			
 			
 			
 			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
 
+
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
